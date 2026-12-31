@@ -4,8 +4,7 @@
 Every tool runs on the same pages, on the same machine, with the same scorer. Everything a reader needs to rerun it is written next to the results.</p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0--only-111111" alt="Licence: AGPL-3.0-only"/></a>
-  <a href="LICENSE-COMMERCIAL"><img src="https://img.shields.io/badge/or-commercial-111111" alt="Or the PDFluent Commercial Licence"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-111111" alt="Licence: MIT"/></a>
   <a href="https://pdfluent.com/benchmarks/opendataloader-bench"><img src="https://img.shields.io/badge/results-pdfluent.com-111111" alt="Results on pdfluent.com"/></a>
   <a href="https://github.com/pdfluent"><img src="https://img.shields.io/badge/by-PDFluent-111111" alt="By PDFluent"/></a>
 </p>
@@ -37,23 +36,6 @@ make repro PY=python3.12
 From a clean checkout this builds the pinned tool environments, runs the tests
 and a real-data subset, and exits non-zero if any step fails. Details are under
 [Reproduce it in one command](#reproduce-it-in-one-command).
-
-## Latest result
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-dark.svg">
-    <img src="https://raw.githubusercontent.com/pdfluent/.github/main/profile/assets/odl-overall-light.svg" alt="opendataloader-bench overall score chart" width="760"/>
-  </picture>
-</p>
-
-PDFluent 1.3.0 ranks above every engine on the published opendataloader-bench leaderboard (as of 3 November 2026)*.
-
-<sub>*Overall score 0.9168 (quality="auto", keep_furniture=True, Linux) against the engines listed in the benchmark README on 3 November 2026; submitted as pull request #37. Other engines have submissions open that are not yet on the leaderboard.</sub>
-
-[Full tables and how to reproduce](https://pdfluent.com/benchmarks/opendataloader-bench)
-
----
 
 ## What is measured
 
@@ -226,13 +208,12 @@ it.
 
 ## Licence
 
-PDFluent is available under two licences, at your option: the GNU AGPLv3
-([LICENSE](LICENSE)) or the PDFluent Commercial Licence
-([LICENSE-COMMERCIAL](LICENSE-COMMERCIAL)). [LICENSE-OFFER](LICENSE-OFFER)
-states the offer. This covers the files written for this repository and the
-files under `engine/`, which are copied from the PDFluent engine and carry the
-same header. The datasets are not part of this repository and keep their own
-licences, listed in [DATASETS.md](DATASETS.md).
+The files written for this repository and the files under `engine/`, which are
+copied from the PDFluent engine, are MIT licensed ([LICENSE](LICENSE)), and so is
+the [PDFluent SDK](https://pdfluent.com) from 1.6.0. The datasets are not part of
+this repository and keep their own licences, listed in [DATASETS.md](DATASETS.md).
+A few scorer files are kept byte-identical to the measured engine commit and
+still carry its older header; [LICENSE](LICENSE) applies to them.
 
 ## More from PDFluent
 
